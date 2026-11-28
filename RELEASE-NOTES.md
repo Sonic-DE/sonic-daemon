@@ -5,11 +5,10 @@ Sonic Daemon is the background service that runs many of SonicDE's small helpers
 ## 6.31.0 (2026-10-20)
 
 - The background service no longer looks for a Wayland window manager when it starts, since SonicDE doesn't use Wayland.
-- Behind the scenes: version update.
 
 ## 6.30.0 (2026-09-12)
 
-- Behind the scenes: version update.
+No SonicDE-specific changes in this release; it brings the package up to date with upstream.
 
 ## 6.29.0 (2026-08-07)
 
