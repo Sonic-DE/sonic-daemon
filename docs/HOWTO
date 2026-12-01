@@ -10,7 +10,6 @@ KDED modules should be useful during the whole session and manage
 information that, for some reason, cannot be kept in any other process.
 
 Here are examples of KDED modules:
- frameworks/baloo/src/kioslaves/kded/baloosearchmodule.cpp   Baloo search module
  kde/workspace/khotkeys/app/kded.cpp                         KHotKeys
 
 A KDED module should install a .desktop file with

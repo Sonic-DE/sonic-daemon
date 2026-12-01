@@ -2,6 +2,10 @@
 
 Sonic Daemon is the background service that runs many of SonicDE's small helpers, such as device notifications and settings watchers.
 
+## Unreleased
+
+- Behind the scenes: the developer notes no longer point to the file indexer as an example.
+
 ## 6.31.0 (2026-10-20)
 
 - The background service no longer looks for a Wayland window manager when it starts, since SonicDE doesn't use Wayland.
