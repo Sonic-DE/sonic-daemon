@@ -2,7 +2,7 @@
 
 Sonic Daemon is the background service that runs many of SonicDE's small helpers, such as device notifications and settings watchers.
 
-## Unreleased
+## 6.33.0 (2026-12-29)
 
 - Behind the scenes: the developer notes no longer point to the file indexer as an example.
 
